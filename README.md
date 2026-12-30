@@ -34,10 +34,10 @@ latest posts: [why updating data in postgres is more expensive than you think](h
 
 <!-- oss-start -->
 
-**77 merged prs** across **8 repos** in the last 12 months.
+**87 merged prs** across **8 repos** in the last 12 months.
 
-flagship: [c2siorg/dataloom](https://github.com/c2siorg/dataloom) · 37 merged prs · full breakdown at [opensource-contributions](https://github.com/hanzalahwaheed/OpenSource-Contributions)
+flagship: [vtbossss/blurt](https://github.com/vtbossss/blurt) · 43 merged prs · full breakdown at [opensource-contributions](https://github.com/hanzalahwaheed/OpenSource-Contributions)
 
-<sub>last updated 2026-12-29</sub>
+<sub>last updated 2026-12-30</sub>
 
 <!-- oss-end -->
