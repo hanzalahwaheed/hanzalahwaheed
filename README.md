@@ -38,6 +38,6 @@ latest posts: [why updating data in postgres is more expensive than you think](h
 
 flagship: [vtbossss/blurt](https://github.com/vtbossss/blurt) · 43 merged prs · full breakdown at [opensource-contributions](https://github.com/hanzalahwaheed/OpenSource-Contributions)
 
-<sub>last updated 2026-12-30</sub>
+<sub>last updated 2026-12-31</sub>
 
 <!-- oss-end -->
