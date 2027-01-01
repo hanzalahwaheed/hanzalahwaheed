@@ -34,10 +34,10 @@ latest posts: [why updating data in postgres is more expensive than you think](h
 
 <!-- oss-start -->
 
-**87 merged prs** across **8 repos** in the last 12 months.
+**86 merged prs** across **7 repos** in the last 12 months.
 
 flagship: [vtbossss/blurt](https://github.com/vtbossss/blurt) · 43 merged prs · full breakdown at [opensource-contributions](https://github.com/hanzalahwaheed/OpenSource-Contributions)
 
-<sub>last updated 2026-12-31</sub>
+<sub>last updated 2027-01-01</sub>
 
 <!-- oss-end -->
